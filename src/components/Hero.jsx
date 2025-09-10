@@ -132,6 +132,29 @@ const Hero = React.memo(() => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, ease: "easeOut" }}
             >
+              <motion.div
+                className="hero-greeting"
+                initial={{ opacity: 0, y: 20, scale: 0.95 }}
+                animate={{ 
+                  opacity: 1, 
+                  y: 0, 
+                  scale: 1
+                }}
+                transition={{ 
+                  duration: 0.8, 
+                  delay: 0.2, 
+                  ease: "easeOut"
+                }}
+                whileHover={{
+                  scale: 1.05,
+                  transition: { 
+                    duration: 0.4,
+                    ease: "easeInOut"
+                  }
+                }}
+              >
+                Hi I am,
+              </motion.div>
               <motion.h1 
                 className="hero-title"
                 animate={{
@@ -157,7 +180,7 @@ const Hero = React.memo(() => {
                     ease: "easeInOut"
                   }}
                 >
-                  Munim
+                  Fluid
                 </motion.span>
                 <motion.span 
                   className="title-line"
@@ -172,7 +195,7 @@ const Hero = React.memo(() => {
                     delay: 0.5
                   }}
                 >
-                  Shahriar
+                  
                 </motion.span>
               </motion.h1>
               

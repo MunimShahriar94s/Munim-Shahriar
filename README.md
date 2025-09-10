@@ -1,6 +1,6 @@
-# Munim Shahriar - Portfolio Website
+# Fluid - Portfolio Website
 
-A professional, architectural-style portfolio website showcasing Munim Shahriar's work as a web developer and designer. Built with modern web technologies and featuring a clean, minimal design aesthetic.
+A professional, architectural-style portfolio website showcasing Fluid's work as a web developer and designer. Built with modern web technologies and featuring a clean, minimal design aesthetic.
 
 ## 🎨 Design Philosophy
 
@@ -175,10 +175,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-- **Email**: munim.shahriar@example.com
+- **Email**: fluid@example.com
 
-- **GitHub**: [@MunimShahriar94s](https://github.com/MunimShahriar94s)
+- **GitHub**: [@Fluid](https://github.com/Fluid)
 
 ---
 
-Built with ❤️ by Munim Shahriar
+Built with ❤️ by Fluid

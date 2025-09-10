@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { Mail, Github, Twitter, Send } from 'lucide-react';
+import { Mail, Github, Twitter, Instagram, Send } from 'lucide-react';
 import emailjs from '@emailjs/browser';
 import './Contact.css';
 
@@ -101,14 +101,20 @@ const Contact = () => {
     {
       name: "GitHub",
       icon: <Github size={20} />,
-      url: "https://github.com/MunimShahriar94s",
+      url: "https://github.com/Fluid94s",
       color: "#333"
     },
     {
       name: "Twitter",
       icon: <Twitter size={20} />,
-      url: "https://x.com/shahriar_m23610",
+      url: "https://x.com/Fluid179387",
       color: "#1DA1F2"
+    },
+    {
+      name: "Instagram",
+      icon: <Instagram size={20} />,
+      url: "https://www.instagram.com/fluid_.dev/",
+      color: "#E4405F"
     }
   ];
 

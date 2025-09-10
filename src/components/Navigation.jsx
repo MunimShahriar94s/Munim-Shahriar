@@ -76,8 +76,8 @@ const Navigation = () => {
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
         >
-          <span className="logo-full">Munim Shahriar</span>
-          <span className="logo-short">M.S.</span>
+          <span className="logo-full">Fluid</span>
+          <span className="logo-short">F.</span>
         </motion.a>
 
         {/* Desktop Navigation */}
