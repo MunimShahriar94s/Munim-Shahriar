@@ -35,7 +35,7 @@ const Projects = () => {
       image: "/images/Stellar-Shop.png",
       technologies: ["React", "Node.js", "Express.js", "PostgreSQL", "JWT", "bcrypt", "Multer"],
       liveUrl: "#",
-      githubUrl: "https://github.com/Fluid/Stellar-Shop",
+      githubUrl: "https://github.com/Fluid94s/Stellar-Shop",
       features: [
         "User authentication & authorization",
         "Product catalog with search & filtering",
@@ -55,7 +55,7 @@ const Projects = () => {
       image: "/images/Golf-Club.png",
       technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
       liveUrl: "https://golf-club-theta.vercel.app/",
-      githubUrl: "https://github.com/Fluid/Golf-Club",
+      githubUrl: "https://github.com/Fluid94s/Golf-Club",
       features: [
         "46-bay floodlit driving range",
         "Toptracer Range technology integration",
@@ -75,7 +75,7 @@ const Projects = () => {
       image: "/images/Sundown-Studio.png",
       technologies: ["React", "CSS3", "JavaScript", "Responsive Design"],
       liveUrl: "https://sundownstudio-gamma.vercel.app/",
-      githubUrl: "https://github.com/Fluid/Sundown-Studio",
+      githubUrl: "https://github.com/Fluid94s/Sundown-Studio",
       features: [
         "Modern creative studio design",
         "Portfolio showcase gallery",

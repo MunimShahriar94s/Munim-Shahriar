@@ -177,8 +177,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Email**: fluid@example.com
 
-- **GitHub**: [@Fluid](https://github.com/Fluid)
+- **GitHub**: [@Fluid94s](https://github.com/Fluid94s)
 
 ---
 
-Built with ❤️ by Fluid
+Built with ❤️ by Fluid94s
