@@ -328,7 +328,7 @@ const About = React.memo(() => {
                 }}
               >
                 <div className="placeholder-content">
-                  <span>F</span>
+                  <span>MS</span>
                 </div>
                 {/* Blueprint-style border */}
                 <div className="blueprint-border" />

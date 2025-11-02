@@ -180,7 +180,7 @@ const Hero = React.memo(() => {
                     ease: "easeInOut"
                   }}
                 >
-                  Fluid
+                  Munim Shahriar
                 </motion.span>
                 <motion.span 
                   className="title-line"

@@ -101,19 +101,19 @@ const Contact = () => {
     {
       name: "GitHub",
       icon: <Github size={20} />,
-      url: "https://github.com/Fluid94s",
+      url: "https://github.com/Munim94s",
       color: "#333"
     },
     {
       name: "Twitter",
       icon: <Twitter size={20} />,
-      url: "https://x.com/Fluid179387",
+      url: "https://x.com/shahriar_m23610",
       color: "#1DA1F2"
     },
     {
       name: "Instagram",
       icon: <Instagram size={20} />,
-      url: "https://www.instagram.com/fluid_.dev/",
+      url: "https://www.instagram.com/munimshahriar91",
       color: "#E4405F"
     }
   ];
